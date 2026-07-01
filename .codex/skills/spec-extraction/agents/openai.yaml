@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spec Extraction"
+  short_description: "Extract implementation-backed spec suites"
+  default_prompt: "Use $spec-extraction to derive a layered docs/spec suite from this repository."

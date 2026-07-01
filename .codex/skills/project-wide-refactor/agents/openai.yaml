@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project-Wide Refactor"
+  short_description: "Explicit-only whole-repo refactor with inventories"
+  default_prompt: "Use $project-wide-refactor to inspect the full repo, create standard refactor and audit inventory docs, execute phased changes, verify them with evidence, and commit each completed phase."

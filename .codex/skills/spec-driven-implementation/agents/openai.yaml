@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spec-Driven Implementation"
+  short_description: "Implement changes through docs/spec workflow"
+  default_prompt: "Use $spec-driven-implementation to make this code change while keeping docs/spec authoritative."
